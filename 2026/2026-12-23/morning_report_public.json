@@ -1,0 +1,292 @@
+{
+  "baseline_for_date": "2026-12-23",
+  "baseline_timestamp": "2026-12-23T00:30:00Z",
+  "content": {
+    "evidence_refs": [
+      "cross_asset_alignment",
+      "crypto",
+      "dollar_yield",
+      "ebd_30ac067fd3e39d479b8a",
+      "ebd_42bc6390a127eacae132",
+      "ebd_5560dbe719e913458a35",
+      "ebd_8629253f6552b5e85b31",
+      "ebd_a50fd1789bec867596fd",
+      "ebd_a82e1b0d0bdfad137a91",
+      "ebd_e92ed12e1f2972d8af37",
+      "equity",
+      "evd_btc_usd_market_move_2026_12_22t00_00_00z",
+      "evd_dxy_market_move_2026_12_22t05_00_00z",
+      "evd_eth_usd_market_move_2026_12_22t00_00_00z",
+      "evd_qqq_market_move_2026_12_21t05_00_00z",
+      "evd_spy_market_move_2026_12_21t05_00_00z",
+      "evd_us10y_market_move_2026_12_21t06_00_00z",
+      "evd_vix_market_move_2026_12_21t06_00_00z",
+      "obs_btc_usd_daily_change_pct_2026_12_22t00_00_00z",
+      "obs_dxy_daily_change_pct_2026_12_22t05_00_00z",
+      "obs_eth_usd_daily_change_pct_2026_12_22t00_00_00z",
+      "obs_qqq_daily_change_pct_2026_12_21t05_00_00z",
+      "obs_spy_daily_change_pct_2026_12_21t05_00_00z",
+      "obs_us10y_daily_change_bps_2026_12_21t06_00_00z",
+      "obs_vix_daily_change_pct_2026_12_21t06_00_00z",
+      "run_20261222T072729Z_consolidated_6b7e10e4762a3811",
+      "run_20261222T072729Z_regime_133493244f818afd",
+      "run_20261222T072729Z_relationships_b6638cdcc939fdd6",
+      "sig_crypto_co_movement_v1_30f447f0fb50",
+      "sig_dollar_yield_co_movement_v1_3dfbd569fe06",
+      "sig_equity_crypto_co_movement_v1_f85021efa8e2",
+      "sig_equity_index_co_movement_v1_79ede115aa6e",
+      "sig_equity_volatility_inverse_move_v1_9011bfff4d3b",
+      "src_yahoo_finance",
+      "src_yahoo_finance_dxy",
+      "src_yahoo_finance_us10y",
+      "src_yahoo_finance_vix",
+      "volatility"
+    ],
+    "known_limitations": [
+      "來源報告有部分資料缺漏；請留意各項證據與來源時間。",
+      "晨報固定於此基準時點；其後市場變化不會改寫本報告。"
+    ],
+    "market_regime": {
+      "classification": "risk_on",
+      "evidence_refs": {
+        "artifact_run_ids": [
+          "run_20261222T072729Z_consolidated_6b7e10e4762a3811",
+          "run_20261222T072729Z_regime_133493244f818afd",
+          "run_20261222T072729Z_relationships_b6638cdcc939fdd6"
+        ],
+        "coverage_inputs": [],
+        "event_ids": [],
+        "evidence_bundle_ids": [
+          "ebd_30ac067fd3e39d479b8a",
+          "ebd_42bc6390a127eacae132",
+          "ebd_5560dbe719e913458a35",
+          "ebd_8629253f6552b5e85b31",
+          "ebd_a50fd1789bec867596fd",
+          "ebd_a82e1b0d0bdfad137a91",
+          "ebd_e92ed12e1f2972d8af37"
+        ],
+        "evidence_ids": [
+          "evd_btc_usd_market_move_2026_12_22t00_00_00z",
+          "evd_dxy_market_move_2026_12_22t05_00_00z",
+          "evd_eth_usd_market_move_2026_12_22t00_00_00z",
+          "evd_qqq_market_move_2026_12_21t05_00_00z",
+          "evd_spy_market_move_2026_12_21t05_00_00z",
+          "evd_us10y_market_move_2026_12_21t06_00_00z",
+          "evd_vix_market_move_2026_12_21t06_00_00z"
+        ],
+        "observation_ids": [
+          "obs_btc_usd_daily_change_pct_2026_12_22t00_00_00z",
+          "obs_dxy_daily_change_pct_2026_12_22t05_00_00z",
+          "obs_eth_usd_daily_change_pct_2026_12_22t00_00_00z",
+          "obs_qqq_daily_change_pct_2026_12_21t05_00_00z",
+          "obs_spy_daily_change_pct_2026_12_21t05_00_00z",
+          "obs_us10y_daily_change_bps_2026_12_21t06_00_00z",
+          "obs_vix_daily_change_pct_2026_12_21t06_00_00z"
+        ],
+        "regime_dimension_ids": [
+          "cross_asset_alignment",
+          "crypto",
+          "dollar_yield",
+          "equity",
+          "volatility"
+        ],
+        "risk_ids": [],
+        "signal_ids": [
+          "sig_crypto_co_movement_v1_30f447f0fb50",
+          "sig_dollar_yield_co_movement_v1_3dfbd569fe06",
+          "sig_equity_crypto_co_movement_v1_f85021efa8e2",
+          "sig_equity_index_co_movement_v1_79ede115aa6e",
+          "sig_equity_volatility_inverse_move_v1_9011bfff4d3b"
+        ],
+        "source_ids": [
+          "src_yahoo_finance",
+          "src_yahoo_finance_dxy",
+          "src_yahoo_finance_us10y",
+          "src_yahoo_finance_vix"
+        ]
+      },
+      "object_id": "int_regime_32d25dfe057542ad",
+      "summary_zh": "市場環境較偏積極（Risk-On）。"
+    },
+    "overnight_highlights": [],
+    "overnight_note_zh": "暫無足夠的已驗證隔夜觀察，不能推斷隔夜市場全貌。",
+    "source_names": [
+      "Yahoo Finance"
+    ],
+    "today_market_one_sentence": "基準時點的已驗證資料顯示，市場環境較偏積極（Risk-On）；以下保留當時重點與資料限制。",
+    "top_items": [
+      {
+        "evidence_refs": {
+          "artifact_run_ids": [
+            "run_20261222T072729Z_consolidated_6b7e10e4762a3811",
+            "run_20261222T072729Z_regime_133493244f818afd",
+            "run_20261222T072729Z_relationships_b6638cdcc939fdd6"
+          ],
+          "coverage_inputs": [],
+          "event_ids": [],
+          "evidence_bundle_ids": [
+            "ebd_30ac067fd3e39d479b8a",
+            "ebd_42bc6390a127eacae132",
+            "ebd_5560dbe719e913458a35",
+            "ebd_8629253f6552b5e85b31",
+            "ebd_a50fd1789bec867596fd",
+            "ebd_a82e1b0d0bdfad137a91",
+            "ebd_e92ed12e1f2972d8af37"
+          ],
+          "evidence_ids": [
+            "evd_btc_usd_market_move_2026_12_22t00_00_00z",
+            "evd_dxy_market_move_2026_12_22t05_00_00z",
+            "evd_eth_usd_market_move_2026_12_22t00_00_00z",
+            "evd_qqq_market_move_2026_12_21t05_00_00z",
+            "evd_spy_market_move_2026_12_21t05_00_00z",
+            "evd_us10y_market_move_2026_12_21t06_00_00z",
+            "evd_vix_market_move_2026_12_21t06_00_00z"
+          ],
+          "observation_ids": [
+            "obs_btc_usd_daily_change_pct_2026_12_22t00_00_00z",
+            "obs_dxy_daily_change_pct_2026_12_22t05_00_00z",
+            "obs_eth_usd_daily_change_pct_2026_12_22t00_00_00z",
+            "obs_qqq_daily_change_pct_2026_12_21t05_00_00z",
+            "obs_spy_daily_change_pct_2026_12_21t05_00_00z",
+            "obs_us10y_daily_change_bps_2026_12_21t06_00_00z",
+            "obs_vix_daily_change_pct_2026_12_21t06_00_00z"
+          ],
+          "regime_dimension_ids": [
+            "cross_asset_alignment",
+            "crypto",
+            "dollar_yield",
+            "equity",
+            "volatility"
+          ],
+          "risk_ids": [],
+          "signal_ids": [
+            "sig_crypto_co_movement_v1_30f447f0fb50",
+            "sig_dollar_yield_co_movement_v1_3dfbd569fe06",
+            "sig_equity_crypto_co_movement_v1_f85021efa8e2",
+            "sig_equity_index_co_movement_v1_79ede115aa6e",
+            "sig_equity_volatility_inverse_move_v1_9011bfff4d3b"
+          ],
+          "source_ids": [
+            "src_yahoo_finance",
+            "src_yahoo_finance_dxy",
+            "src_yahoo_finance_us10y",
+            "src_yahoo_finance_vix"
+          ]
+        },
+        "freshness_status": "current",
+        "headline_zh": "市場環境較偏積極（Risk-On）",
+        "item_id": "top_acc2279edb176a52",
+        "rank": 1,
+        "related_assets": [
+          "BTC-USD",
+          "DXY",
+          "ETH-USD",
+          "QQQ"
+        ],
+        "source_ids": [
+          "src_yahoo_finance",
+          "src_yahoo_finance_dxy",
+          "src_yahoo_finance_us10y",
+          "src_yahoo_finance_vix"
+        ],
+        "source_type": "market_regime",
+        "timestamps": {
+          "detected_at": [],
+          "observed_at": [
+            "2026-12-21T05:00:00Z",
+            "2026-12-21T06:00:00Z",
+            "2026-12-22T00:00:00Z",
+            "2026-12-22T05:00:00Z"
+          ],
+          "scheduled_at": []
+        },
+        "validation_status": "validated",
+        "watch_today_zh": "留意下一輪已驗證市場觀察是否維持相同方向。",
+        "what_happened_zh": "市場環境較偏積極（Risk-On）。",
+        "why_it_matters_zh": "這是目前已驗證資料的分類，不能據此推斷下一段走勢。"
+      },
+      {
+        "evidence_refs": {
+          "artifact_run_ids": [
+            "run_20261222T072729Z_consolidated_6b7e10e4762a3811",
+            "run_20261222T072729Z_relationships_b6638cdcc939fdd6"
+          ],
+          "coverage_inputs": [],
+          "event_ids": [],
+          "evidence_bundle_ids": [
+            "ebd_42bc6390a127eacae132",
+            "ebd_a82e1b0d0bdfad137a91"
+          ],
+          "evidence_ids": [
+            "evd_btc_usd_market_move_2026_12_22t00_00_00z",
+            "evd_eth_usd_market_move_2026_12_22t00_00_00z"
+          ],
+          "observation_ids": [
+            "obs_btc_usd_daily_change_pct_2026_12_22t00_00_00z",
+            "obs_eth_usd_daily_change_pct_2026_12_22t00_00_00z"
+          ],
+          "regime_dimension_ids": [],
+          "risk_ids": [],
+          "signal_ids": [
+            "sig_crypto_co_movement_v1_30f447f0fb50"
+          ],
+          "source_ids": [
+            "src_yahoo_finance"
+          ]
+        },
+        "freshness_status": "current",
+        "headline_zh": "BTC-USD、ETH-USD出現共同變化",
+        "item_id": "top_8a4ff290c801ecea",
+        "rank": 2,
+        "related_assets": [
+          "BTC-USD",
+          "ETH-USD"
+        ],
+        "source_ids": [
+          "src_yahoo_finance"
+        ],
+        "source_type": "cross_asset_signal",
+        "timestamps": {
+          "detected_at": [],
+          "observed_at": [
+            "2026-12-22T00:00:00Z"
+          ],
+          "scheduled_at": []
+        },
+        "validation_status": "validated",
+        "watch_today_zh": "留意下一輪資料中，相關市場是否仍出現同向變化。",
+        "what_happened_zh": "BTC-USD、ETH-USD出現共同變化。",
+        "why_it_matters_zh": "這項觀察涉及多個市場，值得對照各自的來源與觀察時間。"
+      }
+    ]
+  },
+  "data_status": "partial",
+  "freshness_status": "current",
+  "generated_at": "2026-12-23T06:26:24.443186Z",
+  "immutable_for_day": true,
+  "report_id": "morning_2026-12-23_314b34f3541d01882d0d",
+  "report_type": "morning",
+  "sample_only": false,
+  "source_artifact_refs": [
+    {
+      "artifact": "daily_intelligence.json",
+      "freshness_status": "current",
+      "generated_at": "2026-12-22T07:27:29.902352Z",
+      "run_id": "run_20261222T072729Z_intelligence_61d432166d7d79b8",
+      "sha256": "db4317c0307263a7e5f272d098fc40b9cbe5126ea05a365aa4720a3591e9a5aa",
+      "source_timestamp": "2026-12-21T05:00:00Z"
+    },
+    {
+      "artifact": "top_intelligence.json",
+      "freshness_status": "current",
+      "generated_at": "2026-12-22T07:27:29.954648Z",
+      "run_id": "run_20261222T072729Z_top_5dc02b7da4c662f4",
+      "sha256": "d2f26c15f4fefa5448481b11f2f4cd816c37bdd69cbfefe6cf12845c5ae905af",
+      "source_timestamp": "2026-12-21T05:00:00Z"
+    }
+  ],
+  "source_report_date": "2026-12-22",
+  "source_run_id": "run_20261222T072725Z_orchestration_199bdf533cb3",
+  "timezone": "Asia/Taipei",
+  "version": "morning_report_v1"
+}
